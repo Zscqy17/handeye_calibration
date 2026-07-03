@@ -1,0 +1,3 @@
+# Optional pip packages. Prefer apt packages for numpy/opencv/PyQt on ROS Humble.
+pyrealsense2
+piper_sdk

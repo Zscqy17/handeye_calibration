@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>handeye_calibration_ros</name>
+  <version>0.1.0</version>
+  <description>Standalone ROS2 GUI for camera-robot hand-eye calibration.</description>
+
+  <maintainer email="maintainer@example.com">Handeye Calibration Maintainers</maintainer>
+  <license>Apache-2.0</license>  
+
+  <!-- Dependencies -->
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>rcl_interfaces</depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-scipy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-pyqt5</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
